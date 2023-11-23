@@ -1,4 +1,4 @@
-# About bot (( What stuff this bot can do? ))
+# What stuff this bot can do?
 
 + **👀 Group and member management (banning, muting, etc.)**<br>
 This bot has many command to manage members. like ban, mute, warn and... Admins can use this commands against users xD
