@@ -46,3 +46,47 @@ The bot incorporates a system for an unofficial 'warn' feature. Admins can issue
     }
 }
 ```
+
++ **VIP members**:
+The bot maintains a file specifically for storing details about VIP members. VIP members are granted the privilege of sending locked media types in groups. When a member is promoted to VIP status, the bot adds their information to the vips.json file. This dedicated file ensures that VIP members receive special permissions for enhanced media sharing within the group.
+```json
+{
+    "1234567890": "Added By admin ADMIN1"
+}
+```
+
++ **Co Admins**:
+The bot maintains a list of members who are designated as bot admins. These individuals, though not Telegram group admins, possess the authority to command the bot. The list of bot admins is stored in `coadmins.json` by the bot to ensure seamless coordination and effective management of commands within the group.
+```json
+{
+    "1234567890": "Added By admin ADMIN1"
+}
+```
+
++ **Locks**:
+The bot stores media content lock settings in the `locks.json` file. This file serves as a reference for the bot to determine which types of media are currently locked. When media content is locked, the bot checks this file and proceeds to remove the specified locked media type from incoming messages. This mechanism ensures that the bot adheres to the configured media content restrictions within the group.
+```json
+{
+    "audio": true,
+    "document": true,
+    "animation": false,
+    "game": true,
+    "photo": true,
+    "sticker": false,
+    "video": true,
+    "video_note": true,
+    "voice": true,
+    "contact": true,
+    "location": true,
+    "venue": true,
+    "dice": false,
+    "invoice": true,
+    "successful_payment": true,
+    "connected_website": true,
+    "poll": true,
+    "passport_data": true,
+    "web_app_data": true,
+    "forward": true
+}
+```
+> These are default media locks!
