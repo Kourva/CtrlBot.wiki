@@ -22,4 +22,4 @@ bot: List[str] = [
 ]
 ```
 
-**Previous page**: [Database](https://github.com/Kourva/CtrlBot/wiki/Database)
+**Previous page**: [Database](https://github.com/Kourva/CtrlBot/wiki/Database) **|** **Next page**: [Moderation Commands](https://github.com/Kourva/CtrlBot/wiki/Moderation-Commands)
