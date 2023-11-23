@@ -14,4 +14,4 @@ unpin_command: list = [
 ]
 ```
 
-**Previous page**: [VIP & Admin Management Commands](https://github.com/Kourva/CtrlBot/wiki/VIP--&-Admin-Management-Commands) **|** **Next page**: ()[]
+**Previous page**: [Moderation Commands](https://github.com/Kourva/CtrlBot/wiki/Moderation-Commands) **|** **Next page**: [VIP & Admin Management Commands](https://github.com/Kourva/CtrlBot/wiki/VIP--&-Admin-Management-Commands)
