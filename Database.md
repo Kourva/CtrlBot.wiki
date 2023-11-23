@@ -89,4 +89,6 @@ The bot stores media content lock settings in the `locks.json` file. This file s
     "forward": true
 }
 ```
-> These are default media locks!
+> This is default media locks!
+
+**Prevous page**: [Anti Link](https://github.com/Kourva/CtrlBot/wiki/Anti-Link)
