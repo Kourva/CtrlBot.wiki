@@ -1,19 +1,21 @@
 # What stuff this bot can do?
 
 + **👀 Group and member management (banning, muting, etc.)**<br>
-This bot has many command to manage members. like ban, mute, warn and... Admins can use this commands against users xD
+This bot provides a range of commands for member management, including functions like banning, muting, warning, and more. Admins have the ability to utilize these commands against group members.
 
 + **🎡 Fun and engaging content for group members**<br>
-Not added yet bot we will add some extra features like getting time and weather, games and more... which users can use.
+While not yet added, the bot will soon feature additional engaging content such as time and weather queries, games, and more, offering users an enhanced experience.
 
 + **〽️ Comprehensive database and statistics for powerful insights**<br>
-Bot has data section to store some details about group (not any private data like messages...)
+The bot includes a data section designed to store group details (excluding any private message content), enabling a comprehensive database for powerful insights.
 
 + **🚫 Robust anti-link support to keep your group safe**<br>
-Bot has Anti-Link feature to automatically delete any links in groups.
+The bot incorporates an Anti-Link feature, automatically removing any links shared within groups to ensure a secure environment.
 
 + **👤 Automatic management of Telegram service messages**<br>
-Bot will remove any service messages in groups (**e.g** User join the group, User left the group)
+The bot takes care of service messages in groups, such as user join and leave notifications, ensuring a clutter-free environment.
 
 + **🌐 Multi-language support (EN, RU, FA) for a global community**<br>
-Bot supports 3 languages (Russian, English, Persian). Language can be set in group by admin
+Supporting three languages (Russian, English, Persian), the bot allows language customization within groups by administrators.
+
+**Next page**: [Anti Link](https://github.com/Kourva/CtrlBot/wiki/Anti-Link)
