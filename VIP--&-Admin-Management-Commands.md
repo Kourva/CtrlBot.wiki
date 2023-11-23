@@ -30,4 +30,4 @@ demote_command: List[str] = [
 ]
 ```
 
-**Previous page**: [Pin and unPin Commands](https://github.com/Kourva/CtrlBot/wiki/Pin-and-unPin-Commands)
+**Previous page**: [Statistics and Bot-related Commands](https://github.com/Kourva/CtrlBot/wiki/Statistics-and-Bot%E2%80%90related-Commands)
