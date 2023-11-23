@@ -1,4 +1,4 @@
-# ❔ Help: 
+# ❔ Help
 Use this command to access usage instructions and manuals for available commands.
 ```python
 help: List[str] = [
@@ -6,7 +6,7 @@ help: List[str] = [
 ]
 ```
 
-# 🔎 Info: 
+# 🔎 Info
 Retrieve user information within the group using this command.
 ```python
 info: List[str] = [
@@ -14,7 +14,7 @@ info: List[str] = [
 ]
 ```
 
-# 🤖 Bot: 
+# 🤖 Bot
 Utilize this command to ping the bot or confirm its operational status.
 ```python
 bot: List[str] = [
