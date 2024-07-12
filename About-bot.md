@@ -18,4 +18,4 @@ The bot takes care of service messages in groups, such as user join and leave no
 + **🌐 Multi-language support (EN, RU, FA) for a global community**<br>
 Supporting three languages (Russian, English, Persian), the bot allows language customization within groups by administrators.
 
-**Previous page**: [Home](https://github.com/Kourva/CtrlBot/wiki)  **|**  **Next page**: [Anti Link](https://github.com/Kourva/CtrlBot/wiki/Anti-Link)
+**Previous page**: [Home](https://github.com/kozyol/CtrlBot/wiki)  **|**  **Next page**: [Anti Link](https://github.com/kozyol/CtrlBot/wiki/Anti-Link)
