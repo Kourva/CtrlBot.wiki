@@ -23,4 +23,4 @@ def handle_message_with_url(message: ClassVar[Any]) -> NoReturn:
     # Additional code to process or delete messages containing URLs can be added here
 ```
 
-**Previous page**: [About bot](https://github.com/Kourva/CtrlBot/wiki/About-bot) **|** **Next page**: [Database](https://github.com/Kourva/CtrlBot/wiki/Database)
+**Previous page**: [About bot](https://github.com/kozyol/CtrlBot/wiki/About-bot) **|** **Next page**: [Database](https://github.com/kozyol/CtrlBot/wiki/Database)
