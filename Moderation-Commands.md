@@ -33,4 +33,4 @@ unban_command: List[str] = [
 ```
 Note: you can also ban/unban with chat-id: `ban 1234567890 | unban 1234567890`
 
-**Previous page**: [Information and Help Commands](https://github.com/kozyol/CtrlBot/wiki/Information-and-Help-Commands) **|** **Next page**: [Pin and unPin Commands](https://github.com/kozyol/CtrlBot/wiki/Pin-and-unPin-Commands)
+**Previous page**: [Information and Help Commands](https://github.com/Kourva/CtrlBot/wiki/Information-and-Help-Commands) **|** **Next page**: [Pin and unPin Commands](https://github.com/Kourva/CtrlBot/wiki/Pin-and-unPin-Commands)
