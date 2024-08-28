@@ -7,4 +7,4 @@ If you want to download this wiki locally use:
 https://github.com/kozyol/CtrlBot.wiki.git
 ```
 
-**Next page**: [About bot](https://github.com/kozyol/CtrlBot/wiki/About-bot)
+**Next page**: [About bot](https://github.com/Kourva/CtrlBot/wiki/About-bot)
