@@ -4,7 +4,7 @@
 Here you can see bot **usage** and **status**. Navigate between pages to see contents.<br>
 If you want to download this wiki locally use:
 ```bash
-https://github.com/kozyol/CtrlBot.wiki.git
+https://github.com/Kourva/CtrlBot.wiki.git
 ```
 
 **Next page**: [About bot](https://github.com/Kourva/CtrlBot/wiki/About-bot)
