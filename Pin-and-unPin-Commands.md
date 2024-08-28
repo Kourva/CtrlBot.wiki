@@ -14,4 +14,4 @@ unpin_command: List[str] = [
 ]
 ```
 
-**Previous page**: [Moderation Commands](https://github.com/kozyol/CtrlBot/wiki/Moderation-Commands) **|** **Next page**: [Statistics and Bot-related Commands](https://github.com/kozyol/CtrlBot/wiki/Statistics-and-Bot%E2%80%90related-Commands)
+**Previous page**: [Moderation Commands](https://github.com/Kourva/CtrlBot/wiki/Moderation-Commands) **|** **Next page**: [Statistics and Bot-related Commands](https://github.com/Kourva/CtrlBot/wiki/Statistics-and-Bot%E2%80%90related-Commands)
