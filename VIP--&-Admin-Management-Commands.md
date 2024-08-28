@@ -30,4 +30,4 @@ demote_command: List[str] = [
 ]
 ```
 
-**Previous page**: [Statistics and Bot-related Commands](https://github.com/kozyol/CtrlBot/wiki/Statistics-and-Bot%E2%80%90related-Commands)
+**Previous page**: [Statistics and Bot-related Commands](https://github.com/Kourva/CtrlBot/wiki/Statistics-and-Bot%E2%80%90related-Commands)
