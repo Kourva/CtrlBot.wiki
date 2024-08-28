@@ -41,4 +41,4 @@ link_command: List[str] = [
 ]
 ```
 
-**Previous page**: [Pin and unPin Commands](https://github.com/kozyol/CtrlBot/wiki/Pin-and-unPin-Commands) **|** **Next page**: [VIP & Admin Management Commands](https://github.com/kozyol/CtrlBot/wiki/VIP--&-Admin-Management-Commands)
+**Previous page**: [Pin and unPin Commands](https://github.com/Kourva/CtrlBot/wiki/Pin-and-unPin-Commands) **|** **Next page**: [VIP & Admin Management Commands](https://github.com/Kourva/CtrlBot/wiki/VIP--&-Admin-Management-Commands)
